@@ -72,14 +72,6 @@ scenario. Instead of showing isolated SQL commands, it demonstrates how tables,
 constraints, procedures, triggers, and transactions work together to support a
 simple business workflow.
 
-It can be used for:
-
-- DBMS mini projects
-- Oracle SQL and PL/SQL practice
-- College submissions
-- Viva preparation
-- GitHub portfolio showcase
-
 ## Sample Flow
 
 - A customer record is created
